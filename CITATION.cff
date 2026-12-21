@@ -1,0 +1,22 @@
+cff-version: 1.2.0
+message: "If you refer to this work, please cite it as below."
+type: software
+title: "Merce's Isosurface"
+abstract: >-
+  An artwork in which the motion-captured finger and knuckle joints of Merce
+  Cunningham's hands, from the LOOPS project by the OpenEnded Group, structure a
+  smooth field of simulated energy, rendered as an animated isosurface.
+  Originally made in openFrameworks (2009); ported to three.js (2026).
+authors:
+  - family-names: Levin
+    given-names: Golan
+repository-code: "https://github.com/golanlevin/merces_isosurface"
+license: GPL-3.0-or-later
+keywords:
+  - Merce Cunningham
+  - motion capture
+  - metaballs
+  - isosurface
+  - marching cubes
+  - three.js
+  - openFrameworks

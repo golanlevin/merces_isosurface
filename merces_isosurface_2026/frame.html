@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Merce's Isosurface</title>
+<link rel="icon" href="data:,">
+<style>
+  html, body { margin: 0; height: 100%; overflow: hidden; background: #111; }
+  /* The piece runs at exactly 1280x720. If the window is smaller, the frame is scaled
+     down to fit (it is never scaled up). */
+  #frame {
+    position: absolute; left: 50%; top: 50%;
+    width: 1280px; height: 720px; border: 0; display: block;
+    transform: translate(-50%, -50%) scale(var(--s, 1));
+  }
+</style>
+</head>
+<body>
+<iframe id="frame" src="index.html" title="Merce's Isosurface" allow="fullscreen"></iframe>
+<script>
+  const frame = document.getElementById('frame');
+  function fit() {
+    const s = Math.min(1, innerWidth / 1280, innerHeight / 720);
+    frame.style.setProperty('--s', s);
+  }
+  addEventListener('resize', fit);
+  fit();
+  // Keep keyboard focus in the piece, so its keys (space, 1, 2, f, h) work right away.
+  frame.addEventListener('load', () => frame.contentWindow.focus());
+  addEventListener('pointerdown', () => frame.contentWindow.focus());
+</script>
+</body>
+</html>
